@@ -1,0 +1,15 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="agndmt" type="Application" factoryName="Application">
+    <envs>
+      <env name="DB_PASSWORD" value="1234" />
+      <env name="DB_URL" value="jdbc:postgresql://localhost:5432/agendamento_barber" />
+      <env name="DB_USERNAME" value="postgres" />
+      <env name="JWT_SECRET " value="Qw7mTz3Rk9XpLb2Ny6Vc4HsDf8JgAe5W" />
+    </envs>
+    <option name="MAIN_CLASS_NAME" value="dev.gabriel.agendamento_barber.AgendamentoBarberApplication" />
+    <module name="agendamento-barber" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

@@ -1,0 +1,13 @@
+# Variáveis de ambiente (nunca commitar)
+.env
+
+# Build de cada subprojeto
+agendamento-barber/target/
+notificacao-barber/target/
+
+# IDE
+.idea/
+*.iml
+
+# Sistema operacional
+.DS_Store

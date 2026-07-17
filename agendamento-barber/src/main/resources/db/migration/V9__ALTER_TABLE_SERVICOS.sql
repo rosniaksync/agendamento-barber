@@ -1,0 +1,1 @@
+alter table servicos alter column tempo_do_servico type decimal(21,0);

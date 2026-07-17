@@ -1,0 +1,1 @@
+alter table itens_agendamento alter column duracao type decimal(21,0);
