@@ -12,6 +12,6 @@ public class NotificacaoConsumer {
     public void processarAgendamentoCriado(AgendamentoCriadoEventDto eventDto) {
         System.out.println("Enviando e-mail de confirmação para: " + eventDto.nomeCliente());
         System.out.println("Agendamento com: " + eventDto.nomeProfissional() + " na data: " + eventDto.dataHora());
-        System.out.println("Serviços: " + eventDto.servico());
+        System.out.println("Serviços: " + eventDto.servicos());
     }
 }

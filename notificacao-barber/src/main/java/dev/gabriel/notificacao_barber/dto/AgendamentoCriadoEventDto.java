@@ -11,5 +11,5 @@ public record AgendamentoCriadoEventDto(
 
         LocalDateTime dataHora,
 
-        List<String> servico
+        List<String> servicos
 ) {}
