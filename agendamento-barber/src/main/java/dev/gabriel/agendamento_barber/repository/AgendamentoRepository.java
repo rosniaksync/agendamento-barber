@@ -18,4 +18,6 @@ public interface AgendamentoRepository extends JpaRepository<AgendamentoEntity, 
     Page<AgendamentoEntity> findByDataHoraInicioBetween(LocalDateTime dataInicio, LocalDateTime dataFim, Pageable pageable);
 
     Page<AgendamentoEntity> findByProfissional(ProfissionalEntity profissional, Pageable pageable);
+
+    Page
 }
